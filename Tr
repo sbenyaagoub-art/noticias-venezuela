@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias Venezuela Hoy | Actualidad Nacional</title>
+
+    <meta name="description" content="Últimas noticias de Venezuela hoy. Economía, política, sucesos y actualidad nacional actualizada.">
+    <meta name="keywords" content="Noticias Venezuela hoy, Venezuela actualidad, economía Venezuela, política Venezuela">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google AdSense (PEGAR AQUÍ CUANDO TE ACEPTEN) -->
+    <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script> -->
+</head>
+<body>
+
+<header>
+    <h1>🇻🇪 Noticias Venezuela Hoy</h1>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Economía</a>
+        <a href="#">Política</a>
+        <a href="#">Sucesos</a>
+        <a href="#">Migración</a>
+        <a href="#">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <section class="news">
+
+        <article>
+            <h2>Dólar hoy en Venezuela: precio actualizado</h2>
+            <p class="date">Publicado hoy</p>
+            <p>El precio del dólar en Venezuela continúa siendo un tema clave para la economía nacional. Consulta aquí el valor actualizado y su impacto.</p>
+            <a href="#">Leer más</a>
+        </article>
+
+        <article>
+            <h2>Situación política en Venezuela este 2026</h2>
+            <p class="date">Hace 3 horas</p>
+            <p>Las decisiones del gobierno y el panorama político generan reacciones dentro y fuera del país.</p>
+            <a href="#">Leer más</a>
+        </article>
+
+        <article>
+            <h2>Migración venezolana: nuevos datos oficiales</h2>
+            <p class="date">Ayer</p>
+            <p>Las cifras de migración venezolana siguen aumentando. Analizamos los últimos informes publicados.</p>
+            <a href="#">Leer más</a>
+        </article>
+
+    </section>
+
+    <!-- PUBLICIDAD -->
+    <aside class="ads">
+        <p>Publicidad</p>
+        <!-- Aquí va AdSense -->
+    </aside>
+</main>
+
+<footer>
+    <p>© 2026 Noticias Venezuela Hoy</p>
+    <p>
+        <a href="#">Aviso legal</a> |
+        <a href="#">Política de privacidad</a> |
+        <a href="#">Contacto</a>
+    </p>
+</footer>
+
+</body>
+</html>
